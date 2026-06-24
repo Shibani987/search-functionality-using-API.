@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Search App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="search-panel" aria-labelledby="page-title">
+      <div class="title-block">
+        <p class="eyebrow">Wikipedia Search</p>
+        <h1 id="page-title">Find useful articles fast.</h1>
+      </div>
+
+      <form class="search-form" id="searchForm">
+        <label class="sr-only" for="searchInput">Search Wikipedia</label>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search topics, people, places..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit">Search</button>
+      </form>
+
+      <p class="status" id="statusText">Try searching for JavaScript, India, space, or anything you are curious about.</p>
+    </section>
+
+    <section class="results" id="results" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
